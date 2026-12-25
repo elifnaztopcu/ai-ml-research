@@ -16,7 +16,7 @@ Checked out upstream revision `8bc5d13` (PR #1136). Found a concrete documentati
 - Branch: `fix/quiz-node-version`; local commit `a7e9983`.
 - Scoped change: one comment in the English `TROUBLESHOOTING.md` build-troubleshooting command, replacing the obsolete Node.js recommendation with the supported versions documented by the repository. No translations, generated content, code, links or images changed.
 - Validation: `git diff --check` passed; reviewed the one-line diff and compared the corrected recommendation against the upstream instructions. Local runtime is Node.js v24.19.0. No quiz build was run, because the repository explicitly prohibits running it under the translation exclusion. This is a documentation-only correction.
-- PR status: local commit complete, fork/push and actual upstream PR creation pending. Only record a PR link once GitHub confirms creation. The contributor must review and sign the Microsoft CLA personally if prompted.
+- PR submitted: [microsoft/ML-For-Beginners #1152](https://github.com/microsoft/ML-For-Beginners/pull/1152) on 25 December 2026. Merge/review status not independently verified. The contributor must review and sign the Microsoft CLA personally if prompted.
 
 ## Critical discussion
 

@@ -1,0 +1,15 @@
+25 December 2026 - upstream course_auth.py offline execution
+Upstream revision: f0de570
+Azure and dotenv stubs: no live sign-in or model call.
+> python -m unittest -v test_course_preflight
+test_authentication_error_is_actionable (test_course_preflight.CoursePreflightTests.test_authentication_error_is_actionable) ... ok
+test_malformed_endpoint (test_course_preflight.CoursePreflightTests.test_malformed_endpoint) ... ok
+test_missing_config (test_course_preflight.CoursePreflightTests.test_missing_config) ... ok
+test_valid_config_requests_expected_audience (test_course_preflight.CoursePreflightTests.test_valid_config_requests_expected_audience) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK
+Foundry token acquired. If an agent call returns 403, check Foundry User on the project.
+Exit code: 0

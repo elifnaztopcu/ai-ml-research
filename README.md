@@ -12,17 +12,19 @@ Fellow 2: Elif Naz Topçu. Study and implementation workspace, 25 December 2026.
 
 | Assigned repository | Required work | Evidence |
 |---|---|---|
-| Microsoft AI Agents for Beginners | Test | [Repository review and test status](docs/ai-agents-review.md) |
-| Microsoft ML for Beginners | Upstream PR | [Repository review and PR status](docs/ml-pr-review.md) |
+| Microsoft AI Agents for Beginners | Test | [9 passed offline tests and scope](docs/ai-agents-review.md) |
+| Microsoft ML for Beginners | Upstream PR | [Verified documentation correction; PR pending](docs/ml-pr-review.md) |
 | Sebastian Raschka LLMs from Scratch | Original inspired implementation | [Toy next-token model](docs/llm-review.md), [code](bigram.py), [tests](test_bigram.py) |
 
-These are AI-assisted technical study notes, not a claim of personal reading or personal opinions. The author should read the linked sources, review the evidence, and add their own takeaways before submission. The actual test result and PR link must be recorded, not assumed.
+These are AI-assisted technical study notes, not a claim of personal reading or personal opinions. The author should read the linked sources, review the evidence, and add their own takeaways before submission. Offline tests ran successfully; live agent inference was not tested. Actual upstream PR link remains pending.
 
 ## Run the original local demonstration
 
 ```bash
 python bigram.py
-python -m unittest -v
+python -m unittest -v test_bigram
 ```
 
 Python standard library only; no API credentials, downloads, or external dependencies.
+
+The separate upstream test scripts require the corresponding sibling checkout at `../task1-ai-agents`; see the review for the exact tested revision and cells.

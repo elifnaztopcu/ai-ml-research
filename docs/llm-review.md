@@ -16,7 +16,7 @@ For an observed predecessor token x, the estimated probability of y is count(x,y
 
 ## Verification
 
-Run `python bigram.py` and `python -m unittest -v` from the project directory. Tests cover tokenization, conditional probabilities, unseen tokens, deterministic ties and bounded generation. See the saved execution log after the tests run.
+Run `python bigram.py` and `python -m unittest -v test_bigram` from the project directory. All 6 tests passed, covering tokenization, conditional probabilities, unseen tokens, deterministic ties, bounded generation and refitting. See the [saved execution log](bigram-test-log.txt).
 
 ## Critical discussion
 

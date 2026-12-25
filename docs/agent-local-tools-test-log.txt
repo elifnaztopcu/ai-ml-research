@@ -1,0 +1,17 @@
+25 December 2026 - upstream Lesson 17 notebook, offline tool cells 7 and 8
+Upstream revision: f0de570
+> python -m unittest -v test_local_agent_tools
+test_analyze_code (test_local_agent_tools.LocalAgentToolTests.test_analyze_code) ... ok
+test_list_files (test_local_agent_tools.LocalAgentToolTests.test_list_files) ... ok
+test_missing_file (test_local_agent_tools.LocalAgentToolTests.test_missing_file) ... ok
+test_outside_path_denied (test_local_agent_tools.LocalAgentToolTests.test_outside_path_denied) ... ok
+test_read_file (test_local_agent_tools.LocalAgentToolTests.test_read_file) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.041s
+
+OK
+Sample project created in isolated temporary directory.
+auth.py, utils.py
+Observed metrics: {'path': 'auth.py', 'lines': 8, 'functions': 2, 'todos': 1}
+Exit code: 0

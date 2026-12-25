@@ -1,6 +1,4 @@
-# NEXA Week 3 — Task 1
-
-Fellow 2: Elif Naz Topçu. Study and implementation workspace, 25 December 2026.
+ Study and implementation workspace
 
 ## Reading notes
 

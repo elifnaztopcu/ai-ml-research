@@ -1,0 +1,20 @@
+25 December 2026 - local Python demonstration
+> python bigram.py
+P(next | <START>) = {'students': 1.0}
+P(next | students) = {'read': 0.75, 'solve': 0.25}
+P(next | read) = {'books': 0.3333333333333333, 'notes': 0.6666666666666666}
+P(next | unknown) = {}
+Generated: students read notes
+> python -m unittest -v
+test_conditional_probabilities (test_bigram.BigramTests.test_conditional_probabilities) ... ok
+test_generation (test_bigram.BigramTests.test_generation) ... ok
+test_refit_resets_counts (test_bigram.BigramTests.test_refit_resets_counts) ... ok
+test_tie_is_deterministic (test_bigram.BigramTests.test_tie_is_deterministic) ... ok
+test_tokenization (test_bigram.BigramTests.test_tokenization) ... ok
+test_unknown_token (test_bigram.BigramTests.test_unknown_token) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+Exit code: 0
